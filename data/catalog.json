@@ -1,0 +1,102 @@
+[
+  {
+    "id": "feelneedy-fn-w19",
+    "name": "Feelneedy Cordless Stainless Steel Cat Fountain (FN-W19 / 3.5L)",
+    "badge": "Best Multi-Cat Capacity (3.5L)",
+    "batteryMah": 4000,
+    "ratedBatteryDays": 45,
+    "tankLiters": 3.5,
+    "noiseDb": 25,
+    "material": "304 Stainless Steel tank & drinking tray",
+    "fullStainlessTank": true,
+    "waterElectricSeparated": true,
+    "filterLayers": 4,
+    "modes": "Motion Sensor, Timed Interval, Continuous (plugged in)",
+    "bestFor": "Multi-cat households wanting full 304 stainless steel hygiene, 3.5L reserve, and ultra-quiet 20–25 dB flow.",
+    "pros": [
+      "Full 304 stainless steel water tank AND drinking tray help prevent feline chin acne",
+      "Large 3.5L (118 oz) capacity reduces refills in 2–4 cat homes",
+      "Detachable battery module with water-electric separation (~20–25 dB)"
+    ],
+    "cons": [
+      "Continuous flow mode requires plugging into USB power",
+      "4,000 mAh battery is smaller than 5,000 mAh rivals under heavy multi-cat triggers"
+    ],
+    "searchQuery": "Feelneedy Cordless Cat Water Fountain Stainless Steel 3.5L"
+  },
+  {
+    "id": "petlibro-dockstream-plwf115",
+    "name": "Petlibro Dockstream Battery-Operated Fountain (PLWF115)",
+    "badge": "Best Build & Wireless Induction Pump",
+    "batteryMah": 5000,
+    "ratedBatteryDays": 30,
+    "tankLiters": 2.5,
+    "noiseDb": 28,
+    "material": "Stainless steel tray + ABS body",
+    "fullStainlessTank": false,
+    "waterElectricSeparated": true,
+    "filterLayers": 4,
+    "modes": "Radar Motion Sensor + Continuous (plugged in)",
+    "bestFor": "Cat owners prioritizing effortless pump cleaning, 5,000 mAh reliability, and Petlibro ecosystem filters.",
+    "pros": [
+      "5,000 mAh rechargeable pack + wireless induction pump (zero submerged wires)",
+      "Food-grade stainless steel drinking tray with locking snap buckle",
+      "Radar motion sensor, low-water alert, and foreign-object safety shut-off"
+    ],
+    "cons": [
+      "Lower water reservoir is ABS plastic rather than full stainless steel",
+      "2.5L tank refills faster than 3.5L units in 3+ cat homes"
+    ],
+    "searchQuery": "Petlibro Dockstream Battery Operated Cordless Cat Water Fountain PLWF115"
+  },
+  {
+    "id": "uahpet-wireless-pro",
+    "name": "Uahpet Wireless Pro Stainless Steel Fountain (UYSJ06-6)",
+    "badge": "Best Pumpless Safety & 6-Layer Filter",
+    "batteryMah": 5000,
+    "ratedBatteryDays": 45,
+    "tankLiters": 2.0,
+    "noiseDb": 28,
+    "material": "304 Stainless Steel wide tray + BPA-free tank",
+    "fullStainlessTank": false,
+    "waterElectricSeparated": true,
+    "filterLayers": 6,
+    "modes": "Motion Sensor + Timed Interval",
+    "bestFor": "Whisker-sensitive cats and safety-focused owners wanting an external pumpless water-electric barrier.",
+    "pros": [
+      "External pumpless architecture provides complete water-electricity isolation",
+      "5,000 mAh battery with up to 6-layer circulation filtration",
+      "Wide 304 stainless steel whisker-friendly basin under 30 dB"
+    ],
+    "cons": [
+      "Smallest 2.0L (67 oz) tank requires more frequent refills for 2+ cats",
+      "Proprietary 6-layer replacement filter packs cost slightly more per month"
+    ],
+    "searchQuery": "Uahpet Cordless Cat Water Fountain Stainless Steel 5000mAh"
+  },
+  {
+    "id": "downypaws-fursink-cordless",
+    "name": "DownyPaws FurSink Cordless Stainless Steel Fountain",
+    "badge": "Best Value Stainless Cordless",
+    "batteryMah": 4000,
+    "ratedBatteryDays": 35,
+    "tankLiters": 2.5,
+    "noiseDb": 30,
+    "material": "304 Stainless Steel top tray + BPA-free tank",
+    "fullStainlessTank": false,
+    "waterElectricSeparated": true,
+    "filterLayers": 5,
+    "modes": "Motion Sensor + 15-Minute Timed Mode",
+    "bestFor": "Budget-conscious owners wanting USB-C detachable charging and reliable 304 stainless top tray.",
+    "pros": [
+      "Detachable USB-C battery compartment pops off without carrying the wet tank",
+      "304 stainless steel drinking tray + quiet ~30 dB pump with dry-run cutoff",
+      "Dual Sensor and 15-minute Timed modes run 30–45 days per charge"
+    ],
+    "cons": [
+      "Standard model uses a 4,000 mAh battery and 2.5L tank (3L/5,200 mAh Pro variants cost extra)",
+      "Slightly louder (~30 dB) than Feelneedy's 20–25 dB motor in silent bedrooms"
+    ],
+    "searchQuery": "DownyPaws Cordless Cat Water Fountain Stainless Steel 4000mAh"
+  }
+]
